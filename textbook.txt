@@ -1,0 +1,1 @@
+Object-Oriented Programming (OOP) is a software design software aradigm that organizes code into modular "objects" representing real-world entities. By bundling data (attributes) and behaviors (methods) together, OOP improves code reusability and maintainability while resting on four core principles: Encapsulation, Abstraction, Inheritance, and Polymorphism.
