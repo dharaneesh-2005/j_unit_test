@@ -1,18 +1,18 @@
-public class topic {
+public class Topic {
     private String name;
-    private int occuranceCount;
-    public topic(String name , int occuranceCount){
+    private int occurrenceCount;
+    public Topic(String name , int occurrenceCount){
         this.name =name;
-        this.occuranceCount = occuranceCount;
+        this.occurrenceCount = occurrenceCount;
     }
     public void incrementCount(){
-        this.occuranceCount++;
+        this.occurrenceCount++;
     }
     public String getName(){
         return name;
     }
-    public int getOccuranceCount(){
-        return occuranceCount;
+    public int getOccurrenceCount(){
+        return occurrenceCount;
     }
 
 
